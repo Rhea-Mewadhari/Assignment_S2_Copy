@@ -1,0 +1,81 @@
+<web-app xmlns="http://jakarta.ee/xml/ns/jakartaee"
+         version="5.0">
+
+    <!-- Login Servlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- StudentViewServlet -->
+    <servlet>
+        <servlet-name>StudentViewServlet</servlet-name>
+        <servlet-class>servlet.StudentViewServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentViewServlet</servlet-name>
+        <url-pattern>/student/courses</url-pattern>
+    </servlet-mapping>
+
+    <!-- StudentCourseViewServlet -->
+    <servlet>
+        <servlet-name>StudentCourseViewServlet</servlet-name>
+        <servlet-class>servlet.StudentCourseViewServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>StudentCourseViewServlet</servlet-name>
+        <url-pattern>/student/viewSchedule</url-pattern>
+    </servlet-mapping>
+
+    <!-- FacultyServlet -->
+    <servlet>
+        <servlet-name>FacultyServlet</servlet-name>
+        <servlet-class>servlet.FacultyServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FacultyServlet</servlet-name>
+        <url-pattern>/faculty/courses</url-pattern>
+    </servlet-mapping>
+
+    <!--admin course Servlet-->
+    <servlet>
+        <servlet-name>AdminCourseServlet</servlet-name>
+        <servlet-class>servlet.AdminCourseServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminCourseServlet</servlet-name>
+        <url-pattern>/admin/courses</url-pattern>
+    </servlet-mapping>
+
+    <!-- admin faculty -->
+    <servlet>
+        <servlet-name>AdminFacultyServlet</servlet-name>
+        <servlet-class>servlet.AdminFacultyServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminFacultyServlet</servlet-name>
+        <url-pattern>/admin/faculty</url-pattern>
+    </servlet-mapping>
+
+    <!--admin students-->
+    <servlet>
+        <servlet-name>AdminStudentServlet</servlet-name>
+        <servlet-class>servlet.AdminStudentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminStudentServlet</servlet-name>
+        <url-pattern>/admin/students</url-pattern>
+    </servlet-mapping>
+
+    <!-- welcome page -->
+    <welcome-file-list>
+        <welcome-file>main.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
